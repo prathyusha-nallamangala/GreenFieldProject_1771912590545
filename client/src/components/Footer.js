@@ -1,0 +1,1 @@
+import React from 'react';import './Footer.css';const Footer = () => {  return (    <footer>      <div className='footer-content'>        <p>&copy; 2023 MERN Mobile Shop</p>      </div>    </footer>  );};export default Footer;
